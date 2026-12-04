@@ -87,3 +87,87 @@ function leapYear(year){
     }
 }
 leapYear(2025)
+
+// 10. check whether a number is divisible by 5 and 11
+function checkDivisibility(num){
+    if(num % 5 === 0 && num%11 === 0){
+        console.log('number is divisible by 5 and 11')
+    }else{
+        console.log('number is not divisible by 5 and 11')
+    }
+}
+checkDivisibility(55)
+
+// 11. print number from 1 to n
+function OneToN(num){
+    for(let i=1; i<num; i++){
+        console.log('i',i)
+    }
+}
+OneToN(8)
+
+// 12. print from n to 1
+function nToOne(num){
+    for(let i=num; i>0; i--){
+        console.log('i',i)
+    }
+}
+nToOne(10)
+
+// 13. print even numbers from 1 to n
+function printEven(n){
+    for(let i=1; i<=n; i++){
+        if(i % 2 == 0){
+            console.log('even',i)
+        }
+        else{
+            console.log('odd',i)
+        }
+    }
+}
+printEven(17)
+
+// 14. find sum of first n natural number 
+function naturalSum(n){
+    let sum = 0
+    for(let i=1; i<=n; i++){
+        if(n >0){
+         sum = sum + i;
+         console.log('sum',sum)
+        }
+    }
+}
+naturalSum(5)
+
+// 15. find the sum of even numbers
+function evenSum(n){
+    let sum = 0
+    for(let i=0; i<=n; i++){
+        if(i % 2 ==0){
+            sum = sum + i;
+            console.log('sum of even',sum)
+        }
+    }
+}
+evenSum(4)
+
+
+// 16. print multiplication table
+function table(num){
+    for(i=1; i<=10; i++){
+        console.log(`${num} x ${i} = ${num * i}`)
+    }
+}
+table(3)
+
+// 17. calculate factorial of a num
+function fact(num){
+    let factorial = 1;
+    for(let i=1; i<=num; i++){
+            factorial = factorial * i;
+            console.log('factorial',factorial)
+    }
+}
+fact(5)
+
+// 18. 
